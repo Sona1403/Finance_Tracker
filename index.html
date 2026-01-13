@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personal Finance Tracker</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <h1>Personal Finance Tracker
+      <i class="fas fa-sync-alt" id="refreshIcon" title="Refresh" onclick="refreshData()"></i>
+    </h1>
+
+    <!-- Add Transaction Form -->
+    <div class="form-container">
+      <input type="text" id="description" placeholder="Description" required>
+      <input type="number" id="amount" placeholder="Amount" required>
+      <input type="date" id="date" required>
+      <select id="transactionType">
+        <option value="income">Income</option>
+        <option value="expense">Expense</option>
+      </select>
+      <button onclick="addTransaction()">Add Transaction</button>
+    </div>
+
+    <!-- Transaction List -->
+    <div class="transaction-list">
+      <h2>Transactions</h2>
+      <ul id="transactionList"></ul>
+    </div>
+
+    <!-- Financial Summary -->
+    <div class="summary">
+      <h2>Summary</h2>
+      <p id="totalIncome">Total Income: $0</p>
+      <p id="totalExpense">Total Expenses: $0</p>
+      <p id="netBalance">Net Balance: $0</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
